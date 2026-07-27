@@ -1,4 +1,4 @@
-﻿___TERMS_OF_SERVICE___
+___TERMS_OF_SERVICE___
 
 By creating or modifying this file you agree to Google Tag Manager's Community
 Template Gallery Developer Terms of Service available at
@@ -252,8 +252,8 @@ function buildNavigation() {
     source: copyFromDataLayer(
   'gtm.historyChangeSource'
 ),
-    previousUrl: copyFromDataLayer('gtm.oldUrl'),
-    currentUrl: copyFromDataLayer('gtm.newUrl'),
+    origin: copyFromDataLayer('gtm.oldUrl'),
+    destiny: copyFromDataLayer('gtm.newUrl'),
   };
 }
 
